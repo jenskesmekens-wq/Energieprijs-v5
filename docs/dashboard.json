@@ -1,7 +1,7 @@
 {
   "today_date": "30/11/2026",
   "tomorrow_date": "01/12/2026",
-  "current_price": 0.3098,
+  "current_price": 0.35251,
   "cheapest_quarter_today": {
     "time": "13:45",
     "spot_price": 0.17764,
@@ -11,7 +11,10 @@
     "hour": "04:00",
     "price": 0.30794
   },
-  "cheapest_hour_tomorrow": null,
+  "cheapest_hour_tomorrow": {
+    "hour": "04:00",
+    "price": 0.30111
+  },
   "best_2h_window": {
     "from": "03:00",
     "to": "05:00",
@@ -27,7 +30,11 @@
     "to": "06:45",
     "average": 0.31257
   },
-  "best_3h_window_tomorrow": null,
+  "best_3h_window_tomorrow": {
+    "from": "02:00",
+    "to": "05:00",
+    "average": 0.30191
+  },
   "today": [
     {
       "time": "00:00",
@@ -510,5 +517,486 @@
       "total_price": 0.32012
     }
   ],
-  "tomorrow": []
+  "tomorrow": [
+    {
+      "time": "00:00",
+      "spot_price": 0.17638,
+      "total_price": 0.30337
+    },
+    {
+      "time": "00:15",
+      "spot_price": 0.17749,
+      "total_price": 0.30459
+    },
+    {
+      "time": "00:30",
+      "spot_price": 0.18016,
+      "total_price": 0.30753
+    },
+    {
+      "time": "00:45",
+      "spot_price": 0.17665,
+      "total_price": 0.30367
+    },
+    {
+      "time": "01:00",
+      "spot_price": 0.18904,
+      "total_price": 0.31731
+    },
+    {
+      "time": "01:15",
+      "spot_price": 0.18629,
+      "total_price": 0.31429
+    },
+    {
+      "time": "01:30",
+      "spot_price": 0.17984,
+      "total_price": 0.30718
+    },
+    {
+      "time": "01:45",
+      "spot_price": 0.17858,
+      "total_price": 0.30579
+    },
+    {
+      "time": "02:00",
+      "spot_price": 0.17634,
+      "total_price": 0.30333
+    },
+    {
+      "time": "02:15",
+      "spot_price": 0.17771,
+      "total_price": 0.30484
+    },
+    {
+      "time": "02:30",
+      "spot_price": 0.17745,
+      "total_price": 0.30455
+    },
+    {
+      "time": "02:45",
+      "spot_price": 0.17394,
+      "total_price": 0.30068
+    },
+    {
+      "time": "03:00",
+      "spot_price": 0.17679,
+      "total_price": 0.30382
+    },
+    {
+      "time": "03:15",
+      "spot_price": 0.17666,
+      "total_price": 0.30368
+    },
+    {
+      "time": "03:30",
+      "spot_price": 0.17388,
+      "total_price": 0.30062
+    },
+    {
+      "time": "03:45",
+      "spot_price": 0.1706,
+      "total_price": 0.29701
+    },
+    {
+      "time": "04:00",
+      "spot_price": 0.17438,
+      "total_price": 0.30117
+    },
+    {
+      "time": "04:15",
+      "spot_price": 0.17356,
+      "total_price": 0.30027
+    },
+    {
+      "time": "04:30",
+      "spot_price": 0.17424,
+      "total_price": 0.30101
+    },
+    {
+      "time": "04:45",
+      "spot_price": 0.17512,
+      "total_price": 0.30198
+    },
+    {
+      "time": "05:00",
+      "spot_price": 0.18491,
+      "total_price": 0.31277
+    },
+    {
+      "time": "05:15",
+      "spot_price": 0.18744,
+      "total_price": 0.31555
+    },
+    {
+      "time": "05:30",
+      "spot_price": 0.19079,
+      "total_price": 0.31924
+    },
+    {
+      "time": "05:45",
+      "spot_price": 0.18487,
+      "total_price": 0.31272
+    },
+    {
+      "time": "06:00",
+      "spot_price": 0.19739,
+      "total_price": 0.32651
+    },
+    {
+      "time": "06:15",
+      "spot_price": 0.21073,
+      "total_price": 0.3412
+    },
+    {
+      "time": "06:30",
+      "spot_price": 0.19335,
+      "total_price": 0.32206
+    },
+    {
+      "time": "06:45",
+      "spot_price": 0.21071,
+      "total_price": 0.34118
+    },
+    {
+      "time": "07:00",
+      "spot_price": 0.26,
+      "total_price": 0.39546
+    },
+    {
+      "time": "07:15",
+      "spot_price": 0.28022,
+      "total_price": 0.41773
+    },
+    {
+      "time": "07:30",
+      "spot_price": 0.26255,
+      "total_price": 0.39827
+    },
+    {
+      "time": "07:45",
+      "spot_price": 0.26383,
+      "total_price": 0.39968
+    },
+    {
+      "time": "08:00",
+      "spot_price": 0.25677,
+      "total_price": 0.39191
+    },
+    {
+      "time": "08:15",
+      "spot_price": 0.26177,
+      "total_price": 0.39741
+    },
+    {
+      "time": "08:30",
+      "spot_price": 0.26917,
+      "total_price": 0.40556
+    },
+    {
+      "time": "08:45",
+      "spot_price": 0.26813,
+      "total_price": 0.40442
+    },
+    {
+      "time": "09:00",
+      "spot_price": 0.23712,
+      "total_price": 0.37027
+    },
+    {
+      "time": "09:15",
+      "spot_price": 0.24525,
+      "total_price": 0.37922
+    },
+    {
+      "time": "09:30",
+      "spot_price": 0.25021,
+      "total_price": 0.38468
+    },
+    {
+      "time": "09:45",
+      "spot_price": 0.23502,
+      "total_price": 0.36795
+    },
+    {
+      "time": "10:00",
+      "spot_price": 0.23935,
+      "total_price": 0.37272
+    },
+    {
+      "time": "10:15",
+      "spot_price": 0.23267,
+      "total_price": 0.36537
+    },
+    {
+      "time": "10:30",
+      "spot_price": 0.2201,
+      "total_price": 0.35152
+    },
+    {
+      "time": "10:45",
+      "spot_price": 0.21532,
+      "total_price": 0.34626
+    },
+    {
+      "time": "11:00",
+      "spot_price": 0.21591,
+      "total_price": 0.34691
+    },
+    {
+      "time": "11:15",
+      "spot_price": 0.21361,
+      "total_price": 0.34437
+    },
+    {
+      "time": "11:30",
+      "spot_price": 0.21101,
+      "total_price": 0.34151
+    },
+    {
+      "time": "11:45",
+      "spot_price": 0.21184,
+      "total_price": 0.34242
+    },
+    {
+      "time": "12:00",
+      "spot_price": 0.21289,
+      "total_price": 0.34358
+    },
+    {
+      "time": "12:15",
+      "spot_price": 0.20993,
+      "total_price": 0.34032
+    },
+    {
+      "time": "12:30",
+      "spot_price": 0.21438,
+      "total_price": 0.34522
+    },
+    {
+      "time": "12:45",
+      "spot_price": 0.21,
+      "total_price": 0.3404
+    },
+    {
+      "time": "13:00",
+      "spot_price": 0.21407,
+      "total_price": 0.34488
+    },
+    {
+      "time": "13:15",
+      "spot_price": 0.2113,
+      "total_price": 0.34183
+    },
+    {
+      "time": "13:30",
+      "spot_price": 0.20863,
+      "total_price": 0.33889
+    },
+    {
+      "time": "13:45",
+      "spot_price": 0.20833,
+      "total_price": 0.33856
+    },
+    {
+      "time": "14:00",
+      "spot_price": 0.22505,
+      "total_price": 0.35697
+    },
+    {
+      "time": "14:15",
+      "spot_price": 0.22653,
+      "total_price": 0.3586
+    },
+    {
+      "time": "14:30",
+      "spot_price": 0.23,
+      "total_price": 0.36242
+    },
+    {
+      "time": "14:45",
+      "spot_price": 0.23569,
+      "total_price": 0.36869
+    },
+    {
+      "time": "15:00",
+      "spot_price": 0.22481,
+      "total_price": 0.35671
+    },
+    {
+      "time": "15:15",
+      "spot_price": 0.24065,
+      "total_price": 0.37415
+    },
+    {
+      "time": "15:30",
+      "spot_price": 0.25572,
+      "total_price": 0.39075
+    },
+    {
+      "time": "15:45",
+      "spot_price": 0.26042,
+      "total_price": 0.39593
+    },
+    {
+      "time": "16:00",
+      "spot_price": 0.24909,
+      "total_price": 0.38345
+    },
+    {
+      "time": "16:15",
+      "spot_price": 0.25691,
+      "total_price": 0.39206
+    },
+    {
+      "time": "16:30",
+      "spot_price": 0.25832,
+      "total_price": 0.39361
+    },
+    {
+      "time": "16:45",
+      "spot_price": 0.25426,
+      "total_price": 0.38914
+    },
+    {
+      "time": "17:00",
+      "spot_price": 0.26548,
+      "total_price": 0.4015
+    },
+    {
+      "time": "17:15",
+      "spot_price": 0.26418,
+      "total_price": 0.40007
+    },
+    {
+      "time": "17:30",
+      "spot_price": 0.26518,
+      "total_price": 0.40117
+    },
+    {
+      "time": "17:45",
+      "spot_price": 0.26689,
+      "total_price": 0.40305
+    },
+    {
+      "time": "18:00",
+      "spot_price": 0.25999,
+      "total_price": 0.39545
+    },
+    {
+      "time": "18:15",
+      "spot_price": 0.25273,
+      "total_price": 0.38746
+    },
+    {
+      "time": "18:30",
+      "spot_price": 0.24904,
+      "total_price": 0.38339
+    },
+    {
+      "time": "18:45",
+      "spot_price": 0.25026,
+      "total_price": 0.38474
+    },
+    {
+      "time": "19:00",
+      "spot_price": 0.25246,
+      "total_price": 0.38716
+    },
+    {
+      "time": "19:15",
+      "spot_price": 0.23079,
+      "total_price": 0.36329
+    },
+    {
+      "time": "19:30",
+      "spot_price": 0.22107,
+      "total_price": 0.35259
+    },
+    {
+      "time": "19:45",
+      "spot_price": 0.21166,
+      "total_price": 0.34223
+    },
+    {
+      "time": "20:00",
+      "spot_price": 0.22679,
+      "total_price": 0.35889
+    },
+    {
+      "time": "20:15",
+      "spot_price": 0.20097,
+      "total_price": 0.33045
+    },
+    {
+      "time": "20:30",
+      "spot_price": 0.19673,
+      "total_price": 0.32578
+    },
+    {
+      "time": "20:45",
+      "spot_price": 0.19733,
+      "total_price": 0.32644
+    },
+    {
+      "time": "21:00",
+      "spot_price": 0.20447,
+      "total_price": 0.33431
+    },
+    {
+      "time": "21:15",
+      "spot_price": 0.20167,
+      "total_price": 0.33122
+    },
+    {
+      "time": "21:30",
+      "spot_price": 0.20013,
+      "total_price": 0.32953
+    },
+    {
+      "time": "21:45",
+      "spot_price": 0.19328,
+      "total_price": 0.32198
+    },
+    {
+      "time": "22:00",
+      "spot_price": 0.20065,
+      "total_price": 0.3301
+    },
+    {
+      "time": "22:15",
+      "spot_price": 0.19512,
+      "total_price": 0.32401
+    },
+    {
+      "time": "22:30",
+      "spot_price": 0.20007,
+      "total_price": 0.32946
+    },
+    {
+      "time": "22:45",
+      "spot_price": 0.19406,
+      "total_price": 0.32284
+    },
+    {
+      "time": "23:00",
+      "spot_price": 0.19952,
+      "total_price": 0.32886
+    },
+    {
+      "time": "23:15",
+      "spot_price": 0.19026,
+      "total_price": 0.31866
+    },
+    {
+      "time": "23:30",
+      "spot_price": 0.18177,
+      "total_price": 0.30931
+    },
+    {
+      "time": "23:45",
+      "spot_price": 0.17389,
+      "total_price": 0.30063
+    }
+  ]
 }
