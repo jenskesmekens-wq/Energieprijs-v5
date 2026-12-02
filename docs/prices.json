@@ -1,77 +1,77 @@
 {
-  "updated_at": "2026-12-02T01:47:38.197659+00:00",
+  "updated_at": "2026-12-02T23:43:29.439064+00:00",
   "current": {
     "success": true,
     "current": {
-      "timestamp": "2026-12-02T01:00:00.000Z",
-      "price_eur_mwh": 184.1,
-      "price_eur_kwh": 0.1841,
+      "timestamp": "2026-12-02T23:00:00.000Z",
+      "price_eur_mwh": 250,
+      "price_eur_kwh": 0.25,
       "source": "Energy-Charts",
       "day": "today",
-      "hour": 2,
-      "hour_label": "02:00",
+      "hour": 0,
+      "hour_label": "00:00",
       "is_current": true,
       "is_negative": false,
       "price_category": "peak"
     },
-    "timestamp": "2026-12-02T01:47:37.687Z"
+    "timestamp": "2026-12-02T23:43:28.986Z"
   },
   "today": {
     "success": true,
     "source": "Energy-Charts",
     "data": [
       {
-        "timestamp": "2026-12-01T23:00:00.000Z",
-        "price_eur_mwh": 187.08,
-        "price_eur_kwh": 0.18708,
+        "timestamp": "2026-12-02T23:00:00.000Z",
+        "price_eur_mwh": 250,
+        "price_eur_kwh": 0.25,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 0,
         "hour_label": "00:00",
-        "is_current": false,
+        "is_current": true,
         "is_negative": false,
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-01T23:15:00.000Z",
-        "price_eur_mwh": 183.26,
-        "price_eur_kwh": 0.18326,
+        "timestamp": "2026-12-02T23:15:00.000Z",
+        "price_eur_mwh": 238.12,
+        "price_eur_kwh": 0.23812,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 0,
         "hour_label": "00:00",
-        "is_current": false,
+        "is_current": true,
         "is_negative": false,
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-01T23:30:00.000Z",
-        "price_eur_mwh": 180.57,
-        "price_eur_kwh": 0.18057,
+        "timestamp": "2026-12-02T23:30:00.000Z",
+        "price_eur_mwh": 243.6,
+        "price_eur_kwh": 0.2436,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 0,
         "hour_label": "00:00",
-        "is_current": false,
+        "is_current": true,
         "is_negative": false,
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-01T23:45:00.000Z",
-        "price_eur_mwh": 179.73,
-        "price_eur_kwh": 0.17973,
+        "timestamp": "2026-12-02T23:45:00.000Z",
+        "price_eur_mwh": 242.84,
+        "price_eur_kwh": 0.24284,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 0,
         "hour_label": "00:00",
-        "is_current": false,
+        "is_current": true,
         "is_negative": false,
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T00:00:00.000Z",
-        "price_eur_mwh": 187.6,
-        "price_eur_kwh": 0.1876,
+        "timestamp": "2026-12-03T00:00:00.000Z",
+        "price_eur_mwh": 242.31,
+        "price_eur_kwh": 0.24231,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 1,
@@ -81,9 +81,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T00:15:00.000Z",
-        "price_eur_mwh": 183.96,
-        "price_eur_kwh": 0.18396,
+        "timestamp": "2026-12-03T00:15:00.000Z",
+        "price_eur_mwh": 237.58,
+        "price_eur_kwh": 0.23758,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 1,
@@ -93,9 +93,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T00:30:00.000Z",
-        "price_eur_mwh": 185.3,
-        "price_eur_kwh": 0.1853,
+        "timestamp": "2026-12-03T00:30:00.000Z",
+        "price_eur_mwh": 235.97,
+        "price_eur_kwh": 0.23597,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 1,
@@ -105,9 +105,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T00:45:00.000Z",
-        "price_eur_mwh": 183.42,
-        "price_eur_kwh": 0.18342,
+        "timestamp": "2026-12-03T00:45:00.000Z",
+        "price_eur_mwh": 234.29,
+        "price_eur_kwh": 0.23429,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 1,
@@ -117,57 +117,57 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T01:00:00.000Z",
-        "price_eur_mwh": 184.1,
-        "price_eur_kwh": 0.1841,
+        "timestamp": "2026-12-03T01:00:00.000Z",
+        "price_eur_mwh": 238.25,
+        "price_eur_kwh": 0.23825,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 2,
         "hour_label": "02:00",
-        "is_current": true,
+        "is_current": false,
         "is_negative": false,
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T01:15:00.000Z",
-        "price_eur_mwh": 182.85,
-        "price_eur_kwh": 0.18285,
+        "timestamp": "2026-12-03T01:15:00.000Z",
+        "price_eur_mwh": 236.78,
+        "price_eur_kwh": 0.23678,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 2,
         "hour_label": "02:00",
-        "is_current": true,
+        "is_current": false,
         "is_negative": false,
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T01:30:00.000Z",
-        "price_eur_mwh": 180.87,
-        "price_eur_kwh": 0.18087,
+        "timestamp": "2026-12-03T01:30:00.000Z",
+        "price_eur_mwh": 233.44,
+        "price_eur_kwh": 0.23344,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 2,
         "hour_label": "02:00",
-        "is_current": true,
+        "is_current": false,
         "is_negative": false,
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T01:45:00.000Z",
-        "price_eur_mwh": 178.77,
-        "price_eur_kwh": 0.17877,
+        "timestamp": "2026-12-03T01:45:00.000Z",
+        "price_eur_mwh": 228.28,
+        "price_eur_kwh": 0.22828,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 2,
         "hour_label": "02:00",
-        "is_current": true,
+        "is_current": false,
         "is_negative": false,
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T02:00:00.000Z",
-        "price_eur_mwh": 176.24,
-        "price_eur_kwh": 0.17624,
+        "timestamp": "2026-12-03T02:00:00.000Z",
+        "price_eur_mwh": 227.01,
+        "price_eur_kwh": 0.22701,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 3,
@@ -177,9 +177,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T02:15:00.000Z",
-        "price_eur_mwh": 176.64,
-        "price_eur_kwh": 0.17664,
+        "timestamp": "2026-12-03T02:15:00.000Z",
+        "price_eur_mwh": 229.95,
+        "price_eur_kwh": 0.22995,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 3,
@@ -189,9 +189,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T02:30:00.000Z",
-        "price_eur_mwh": 173.41,
-        "price_eur_kwh": 0.17341,
+        "timestamp": "2026-12-03T02:30:00.000Z",
+        "price_eur_mwh": 226.94,
+        "price_eur_kwh": 0.22694,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 3,
@@ -201,9 +201,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T02:45:00.000Z",
-        "price_eur_mwh": 171.19,
-        "price_eur_kwh": 0.17119,
+        "timestamp": "2026-12-03T02:45:00.000Z",
+        "price_eur_mwh": 224.2,
+        "price_eur_kwh": 0.2242,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 3,
@@ -213,9 +213,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T03:00:00.000Z",
-        "price_eur_mwh": 177.08,
-        "price_eur_kwh": 0.17708,
+        "timestamp": "2026-12-03T03:00:00.000Z",
+        "price_eur_mwh": 211.87,
+        "price_eur_kwh": 0.21187,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 4,
@@ -225,9 +225,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T03:15:00.000Z",
-        "price_eur_mwh": 177.09,
-        "price_eur_kwh": 0.17709,
+        "timestamp": "2026-12-03T03:15:00.000Z",
+        "price_eur_mwh": 217.6,
+        "price_eur_kwh": 0.2176,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 4,
@@ -237,9 +237,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T03:30:00.000Z",
-        "price_eur_mwh": 177.1,
-        "price_eur_kwh": 0.1771,
+        "timestamp": "2026-12-03T03:30:00.000Z",
+        "price_eur_mwh": 224.1,
+        "price_eur_kwh": 0.2241,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 4,
@@ -249,9 +249,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T03:45:00.000Z",
-        "price_eur_mwh": 179.26,
-        "price_eur_kwh": 0.17926,
+        "timestamp": "2026-12-03T03:45:00.000Z",
+        "price_eur_mwh": 211.75,
+        "price_eur_kwh": 0.21175,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 4,
@@ -261,9 +261,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T04:00:00.000Z",
-        "price_eur_mwh": 180.86,
-        "price_eur_kwh": 0.18086,
+        "timestamp": "2026-12-03T04:00:00.000Z",
+        "price_eur_mwh": 230.86,
+        "price_eur_kwh": 0.23086,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 5,
@@ -273,9 +273,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T04:15:00.000Z",
-        "price_eur_mwh": 184.15,
-        "price_eur_kwh": 0.18415,
+        "timestamp": "2026-12-03T04:15:00.000Z",
+        "price_eur_mwh": 216.97,
+        "price_eur_kwh": 0.21697,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 5,
@@ -285,9 +285,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T04:30:00.000Z",
-        "price_eur_mwh": 195.34,
-        "price_eur_kwh": 0.19534,
+        "timestamp": "2026-12-03T04:30:00.000Z",
+        "price_eur_mwh": 197.51,
+        "price_eur_kwh": 0.19751,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 5,
@@ -297,9 +297,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T04:45:00.000Z",
-        "price_eur_mwh": 202.67,
-        "price_eur_kwh": 0.20267,
+        "timestamp": "2026-12-03T04:45:00.000Z",
+        "price_eur_mwh": 199.23,
+        "price_eur_kwh": 0.19923,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 5,
@@ -309,9 +309,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T05:00:00.000Z",
-        "price_eur_mwh": 184.92,
-        "price_eur_kwh": 0.18492,
+        "timestamp": "2026-12-03T05:00:00.000Z",
+        "price_eur_mwh": 240.87,
+        "price_eur_kwh": 0.24087,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 6,
@@ -321,9 +321,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T05:15:00.000Z",
-        "price_eur_mwh": 189.04,
-        "price_eur_kwh": 0.18904,
+        "timestamp": "2026-12-03T05:15:00.000Z",
+        "price_eur_mwh": 271.88,
+        "price_eur_kwh": 0.27188,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 6,
@@ -333,9 +333,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T05:30:00.000Z",
-        "price_eur_mwh": 190.36,
-        "price_eur_kwh": 0.19036,
+        "timestamp": "2026-12-03T05:30:00.000Z",
+        "price_eur_mwh": 277.13,
+        "price_eur_kwh": 0.27713,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 6,
@@ -345,9 +345,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T05:45:00.000Z",
-        "price_eur_mwh": 201.51,
-        "price_eur_kwh": 0.20151,
+        "timestamp": "2026-12-03T05:45:00.000Z",
+        "price_eur_mwh": 289.7,
+        "price_eur_kwh": 0.2897,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 6,
@@ -357,9 +357,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T06:00:00.000Z",
-        "price_eur_mwh": 198.24,
-        "price_eur_kwh": 0.19824,
+        "timestamp": "2026-12-03T06:00:00.000Z",
+        "price_eur_mwh": 339.73,
+        "price_eur_kwh": 0.33973,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 7,
@@ -369,9 +369,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T06:15:00.000Z",
-        "price_eur_mwh": 215.48,
-        "price_eur_kwh": 0.21548,
+        "timestamp": "2026-12-03T06:15:00.000Z",
+        "price_eur_mwh": 453.19,
+        "price_eur_kwh": 0.45319,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 7,
@@ -381,9 +381,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T06:30:00.000Z",
-        "price_eur_mwh": 204.4,
-        "price_eur_kwh": 0.2044,
+        "timestamp": "2026-12-03T06:30:00.000Z",
+        "price_eur_mwh": 497.29,
+        "price_eur_kwh": 0.49729,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 7,
@@ -393,9 +393,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T06:45:00.000Z",
-        "price_eur_mwh": 220,
-        "price_eur_kwh": 0.22,
+        "timestamp": "2026-12-03T06:45:00.000Z",
+        "price_eur_mwh": 558.4,
+        "price_eur_kwh": 0.5584,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 7,
@@ -405,9 +405,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T07:00:00.000Z",
-        "price_eur_mwh": 223.22,
-        "price_eur_kwh": 0.22322,
+        "timestamp": "2026-12-03T07:00:00.000Z",
+        "price_eur_mwh": 574.92,
+        "price_eur_kwh": 0.57492,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 8,
@@ -417,9 +417,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T07:15:00.000Z",
-        "price_eur_mwh": 225.89,
-        "price_eur_kwh": 0.22589,
+        "timestamp": "2026-12-03T07:15:00.000Z",
+        "price_eur_mwh": 585.04,
+        "price_eur_kwh": 0.58504,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 8,
@@ -429,9 +429,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T07:30:00.000Z",
-        "price_eur_mwh": 223.12,
-        "price_eur_kwh": 0.22312,
+        "timestamp": "2026-12-03T07:30:00.000Z",
+        "price_eur_mwh": 653.37,
+        "price_eur_kwh": 0.65337,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 8,
@@ -441,9 +441,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T07:45:00.000Z",
-        "price_eur_mwh": 224.65,
-        "price_eur_kwh": 0.22465,
+        "timestamp": "2026-12-03T07:45:00.000Z",
+        "price_eur_mwh": 600,
+        "price_eur_kwh": 0.6,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 8,
@@ -453,9 +453,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T08:00:00.000Z",
-        "price_eur_mwh": 242.51,
-        "price_eur_kwh": 0.24251,
+        "timestamp": "2026-12-03T08:00:00.000Z",
+        "price_eur_mwh": 639.72,
+        "price_eur_kwh": 0.63972,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 9,
@@ -465,9 +465,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T08:15:00.000Z",
-        "price_eur_mwh": 236.26,
-        "price_eur_kwh": 0.23626,
+        "timestamp": "2026-12-03T08:15:00.000Z",
+        "price_eur_mwh": 599.34,
+        "price_eur_kwh": 0.59934,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 9,
@@ -477,9 +477,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T08:30:00.000Z",
-        "price_eur_mwh": 220,
-        "price_eur_kwh": 0.22,
+        "timestamp": "2026-12-03T08:30:00.000Z",
+        "price_eur_mwh": 583.67,
+        "price_eur_kwh": 0.58367,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 9,
@@ -489,9 +489,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T08:45:00.000Z",
-        "price_eur_mwh": 220.33,
-        "price_eur_kwh": 0.22033,
+        "timestamp": "2026-12-03T08:45:00.000Z",
+        "price_eur_mwh": 534.36,
+        "price_eur_kwh": 0.53436,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 9,
@@ -501,9 +501,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T09:00:00.000Z",
-        "price_eur_mwh": 221.22,
-        "price_eur_kwh": 0.22122,
+        "timestamp": "2026-12-03T09:00:00.000Z",
+        "price_eur_mwh": 549.45,
+        "price_eur_kwh": 0.54945,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 10,
@@ -513,9 +513,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T09:15:00.000Z",
-        "price_eur_mwh": 220,
-        "price_eur_kwh": 0.22,
+        "timestamp": "2026-12-03T09:15:00.000Z",
+        "price_eur_mwh": 524.34,
+        "price_eur_kwh": 0.52434,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 10,
@@ -525,9 +525,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T09:30:00.000Z",
-        "price_eur_mwh": 218.36,
-        "price_eur_kwh": 0.21836,
+        "timestamp": "2026-12-03T09:30:00.000Z",
+        "price_eur_mwh": 502.66,
+        "price_eur_kwh": 0.50266,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 10,
@@ -537,9 +537,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T09:45:00.000Z",
-        "price_eur_mwh": 217.28,
-        "price_eur_kwh": 0.21728,
+        "timestamp": "2026-12-03T09:45:00.000Z",
+        "price_eur_mwh": 478.9,
+        "price_eur_kwh": 0.4789,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 10,
@@ -549,9 +549,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T10:00:00.000Z",
-        "price_eur_mwh": 213.88,
-        "price_eur_kwh": 0.21388,
+        "timestamp": "2026-12-03T10:00:00.000Z",
+        "price_eur_mwh": 488.33,
+        "price_eur_kwh": 0.48833,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 11,
@@ -561,9 +561,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T10:15:00.000Z",
-        "price_eur_mwh": 216.52,
-        "price_eur_kwh": 0.21652,
+        "timestamp": "2026-12-03T10:15:00.000Z",
+        "price_eur_mwh": 476.78,
+        "price_eur_kwh": 0.47678,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 11,
@@ -573,9 +573,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T10:30:00.000Z",
-        "price_eur_mwh": 219.75,
-        "price_eur_kwh": 0.21975,
+        "timestamp": "2026-12-03T10:30:00.000Z",
+        "price_eur_mwh": 470.12,
+        "price_eur_kwh": 0.47012,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 11,
@@ -585,9 +585,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T10:45:00.000Z",
-        "price_eur_mwh": 226.45,
-        "price_eur_kwh": 0.22645,
+        "timestamp": "2026-12-03T10:45:00.000Z",
+        "price_eur_mwh": 475.87,
+        "price_eur_kwh": 0.47587,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 11,
@@ -597,9 +597,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T11:00:00.000Z",
-        "price_eur_mwh": 224.73,
-        "price_eur_kwh": 0.22473,
+        "timestamp": "2026-12-03T11:00:00.000Z",
+        "price_eur_mwh": 487.81,
+        "price_eur_kwh": 0.48781,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 12,
@@ -609,9 +609,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T11:15:00.000Z",
-        "price_eur_mwh": 223.93,
-        "price_eur_kwh": 0.22393,
+        "timestamp": "2026-12-03T11:15:00.000Z",
+        "price_eur_mwh": 481.4,
+        "price_eur_kwh": 0.4814,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 12,
@@ -621,9 +621,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T11:30:00.000Z",
-        "price_eur_mwh": 225.5,
-        "price_eur_kwh": 0.2255,
+        "timestamp": "2026-12-03T11:30:00.000Z",
+        "price_eur_mwh": 500.67,
+        "price_eur_kwh": 0.50067,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 12,
@@ -633,9 +633,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T11:45:00.000Z",
-        "price_eur_mwh": 223.06,
-        "price_eur_kwh": 0.22306,
+        "timestamp": "2026-12-03T11:45:00.000Z",
+        "price_eur_mwh": 499.52,
+        "price_eur_kwh": 0.49952,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 12,
@@ -645,9 +645,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T12:00:00.000Z",
-        "price_eur_mwh": 223.53,
-        "price_eur_kwh": 0.22353,
+        "timestamp": "2026-12-03T12:00:00.000Z",
+        "price_eur_mwh": 550.74,
+        "price_eur_kwh": 0.55074,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 13,
@@ -657,9 +657,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T12:15:00.000Z",
-        "price_eur_mwh": 222.81,
-        "price_eur_kwh": 0.22281,
+        "timestamp": "2026-12-03T12:15:00.000Z",
+        "price_eur_mwh": 519.86,
+        "price_eur_kwh": 0.51986,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 13,
@@ -669,9 +669,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T12:30:00.000Z",
-        "price_eur_mwh": 225.82,
-        "price_eur_kwh": 0.22582,
+        "timestamp": "2026-12-03T12:30:00.000Z",
+        "price_eur_mwh": 509.43,
+        "price_eur_kwh": 0.50943,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 13,
@@ -681,9 +681,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T12:45:00.000Z",
-        "price_eur_mwh": 227.55,
-        "price_eur_kwh": 0.22755,
+        "timestamp": "2026-12-03T12:45:00.000Z",
+        "price_eur_mwh": 514.08,
+        "price_eur_kwh": 0.51408,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 13,
@@ -693,9 +693,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T13:00:00.000Z",
-        "price_eur_mwh": 217.27,
-        "price_eur_kwh": 0.21727,
+        "timestamp": "2026-12-03T13:00:00.000Z",
+        "price_eur_mwh": 525.59,
+        "price_eur_kwh": 0.52559,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 14,
@@ -705,9 +705,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T13:15:00.000Z",
-        "price_eur_mwh": 232.73,
-        "price_eur_kwh": 0.23273,
+        "timestamp": "2026-12-03T13:15:00.000Z",
+        "price_eur_mwh": 564.39,
+        "price_eur_kwh": 0.56439,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 14,
@@ -717,9 +717,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T13:30:00.000Z",
-        "price_eur_mwh": 247.07,
-        "price_eur_kwh": 0.24707,
+        "timestamp": "2026-12-03T13:30:00.000Z",
+        "price_eur_mwh": 592.63,
+        "price_eur_kwh": 0.59263,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 14,
@@ -729,9 +729,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T13:45:00.000Z",
-        "price_eur_mwh": 266.93,
-        "price_eur_kwh": 0.26693,
+        "timestamp": "2026-12-03T13:45:00.000Z",
+        "price_eur_mwh": 633.18,
+        "price_eur_kwh": 0.63318,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 14,
@@ -741,9 +741,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T14:00:00.000Z",
-        "price_eur_mwh": 241.52,
-        "price_eur_kwh": 0.24152,
+        "timestamp": "2026-12-03T14:00:00.000Z",
+        "price_eur_mwh": 581.63,
+        "price_eur_kwh": 0.58163,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 15,
@@ -753,9 +753,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T14:15:00.000Z",
-        "price_eur_mwh": 253.76,
-        "price_eur_kwh": 0.25376,
+        "timestamp": "2026-12-03T14:15:00.000Z",
+        "price_eur_mwh": 620.41,
+        "price_eur_kwh": 0.62041,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 15,
@@ -765,9 +765,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T14:30:00.000Z",
-        "price_eur_mwh": 262.65,
-        "price_eur_kwh": 0.26265,
+        "timestamp": "2026-12-03T14:30:00.000Z",
+        "price_eur_mwh": 650.3,
+        "price_eur_kwh": 0.6503,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 15,
@@ -777,9 +777,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T14:45:00.000Z",
-        "price_eur_mwh": 270,
-        "price_eur_kwh": 0.27,
+        "timestamp": "2026-12-03T14:45:00.000Z",
+        "price_eur_mwh": 684.16,
+        "price_eur_kwh": 0.68416,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 15,
@@ -789,9 +789,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T15:00:00.000Z",
-        "price_eur_mwh": 279.65,
-        "price_eur_kwh": 0.27965,
+        "timestamp": "2026-12-03T15:00:00.000Z",
+        "price_eur_mwh": 620.23,
+        "price_eur_kwh": 0.62023,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 16,
@@ -801,9 +801,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T15:15:00.000Z",
-        "price_eur_mwh": 294.7,
-        "price_eur_kwh": 0.2947,
+        "timestamp": "2026-12-03T15:15:00.000Z",
+        "price_eur_mwh": 665.76,
+        "price_eur_kwh": 0.66576,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 16,
@@ -813,9 +813,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T15:30:00.000Z",
-        "price_eur_mwh": 302.12,
-        "price_eur_kwh": 0.30212,
+        "timestamp": "2026-12-03T15:30:00.000Z",
+        "price_eur_mwh": 687.99,
+        "price_eur_kwh": 0.68799,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 16,
@@ -825,9 +825,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T15:45:00.000Z",
-        "price_eur_mwh": 307.55,
-        "price_eur_kwh": 0.30755,
+        "timestamp": "2026-12-03T15:45:00.000Z",
+        "price_eur_mwh": 706.17,
+        "price_eur_kwh": 0.70617,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 16,
@@ -837,9 +837,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T16:00:00.000Z",
-        "price_eur_mwh": 309.55,
-        "price_eur_kwh": 0.30955,
+        "timestamp": "2026-12-03T16:00:00.000Z",
+        "price_eur_mwh": 721.24,
+        "price_eur_kwh": 0.72124,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 17,
@@ -849,9 +849,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T16:15:00.000Z",
-        "price_eur_mwh": 311.26,
-        "price_eur_kwh": 0.31126,
+        "timestamp": "2026-12-03T16:15:00.000Z",
+        "price_eur_mwh": 751.89,
+        "price_eur_kwh": 0.75189,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 17,
@@ -861,9 +861,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T16:30:00.000Z",
-        "price_eur_mwh": 310.25,
-        "price_eur_kwh": 0.31025,
+        "timestamp": "2026-12-03T16:30:00.000Z",
+        "price_eur_mwh": 828.47,
+        "price_eur_kwh": 0.82847,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 17,
@@ -873,9 +873,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T16:45:00.000Z",
-        "price_eur_mwh": 311.38,
-        "price_eur_kwh": 0.31138,
+        "timestamp": "2026-12-03T16:45:00.000Z",
+        "price_eur_mwh": 869.16,
+        "price_eur_kwh": 0.86916,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 17,
@@ -885,9 +885,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T17:00:00.000Z",
-        "price_eur_mwh": 320.94,
-        "price_eur_kwh": 0.32094,
+        "timestamp": "2026-12-03T17:00:00.000Z",
+        "price_eur_mwh": 756.34,
+        "price_eur_kwh": 0.75634,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 18,
@@ -897,9 +897,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T17:15:00.000Z",
-        "price_eur_mwh": 308.84,
-        "price_eur_kwh": 0.30884,
+        "timestamp": "2026-12-03T17:15:00.000Z",
+        "price_eur_mwh": 772.12,
+        "price_eur_kwh": 0.77212,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 18,
@@ -909,9 +909,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T17:30:00.000Z",
-        "price_eur_mwh": 313.31,
-        "price_eur_kwh": 0.31331,
+        "timestamp": "2026-12-03T17:30:00.000Z",
+        "price_eur_mwh": 858.58,
+        "price_eur_kwh": 0.85858,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 18,
@@ -921,9 +921,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T17:45:00.000Z",
-        "price_eur_mwh": 316.97,
-        "price_eur_kwh": 0.31697,
+        "timestamp": "2026-12-03T17:45:00.000Z",
+        "price_eur_mwh": 864.94,
+        "price_eur_kwh": 0.86494,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 18,
@@ -933,9 +933,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T18:00:00.000Z",
-        "price_eur_mwh": 310.24,
-        "price_eur_kwh": 0.31024,
+        "timestamp": "2026-12-03T18:00:00.000Z",
+        "price_eur_mwh": 851.33,
+        "price_eur_kwh": 0.85133,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 19,
@@ -945,9 +945,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T18:15:00.000Z",
-        "price_eur_mwh": 306.86,
-        "price_eur_kwh": 0.30686,
+        "timestamp": "2026-12-03T18:15:00.000Z",
+        "price_eur_mwh": 824.95,
+        "price_eur_kwh": 0.82495,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 19,
@@ -957,9 +957,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T18:30:00.000Z",
-        "price_eur_mwh": 314.92,
-        "price_eur_kwh": 0.31492,
+        "timestamp": "2026-12-03T18:30:00.000Z",
+        "price_eur_mwh": 749.4,
+        "price_eur_kwh": 0.7494,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 19,
@@ -969,9 +969,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T18:45:00.000Z",
-        "price_eur_mwh": 316.53,
-        "price_eur_kwh": 0.31653,
+        "timestamp": "2026-12-03T18:45:00.000Z",
+        "price_eur_mwh": 660.6,
+        "price_eur_kwh": 0.6606,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 19,
@@ -981,9 +981,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T19:00:00.000Z",
-        "price_eur_mwh": 314.39,
-        "price_eur_kwh": 0.31439,
+        "timestamp": "2026-12-03T19:00:00.000Z",
+        "price_eur_mwh": 650.01,
+        "price_eur_kwh": 0.65001,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 20,
@@ -993,9 +993,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T19:15:00.000Z",
-        "price_eur_mwh": 312.33,
-        "price_eur_kwh": 0.31233,
+        "timestamp": "2026-12-03T19:15:00.000Z",
+        "price_eur_mwh": 553.54,
+        "price_eur_kwh": 0.55354,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 20,
@@ -1005,9 +1005,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T19:30:00.000Z",
-        "price_eur_mwh": 307.51,
-        "price_eur_kwh": 0.30751,
+        "timestamp": "2026-12-03T19:30:00.000Z",
+        "price_eur_mwh": 507.86,
+        "price_eur_kwh": 0.50786,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 20,
@@ -1017,9 +1017,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T19:45:00.000Z",
-        "price_eur_mwh": 295.15,
-        "price_eur_kwh": 0.29515,
+        "timestamp": "2026-12-03T19:45:00.000Z",
+        "price_eur_mwh": 453.9,
+        "price_eur_kwh": 0.4539,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 20,
@@ -1029,9 +1029,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T20:00:00.000Z",
-        "price_eur_mwh": 314.35,
-        "price_eur_kwh": 0.31435,
+        "timestamp": "2026-12-03T20:00:00.000Z",
+        "price_eur_mwh": 468.91,
+        "price_eur_kwh": 0.46891,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 21,
@@ -1041,9 +1041,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T20:15:00.000Z",
-        "price_eur_mwh": 290.35,
-        "price_eur_kwh": 0.29035,
+        "timestamp": "2026-12-03T20:15:00.000Z",
+        "price_eur_mwh": 409.27,
+        "price_eur_kwh": 0.40927,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 21,
@@ -1053,9 +1053,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T20:30:00.000Z",
-        "price_eur_mwh": 270.23,
-        "price_eur_kwh": 0.27023,
+        "timestamp": "2026-12-03T20:30:00.000Z",
+        "price_eur_mwh": 374.94,
+        "price_eur_kwh": 0.37494,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 21,
@@ -1065,9 +1065,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T20:45:00.000Z",
-        "price_eur_mwh": 251.57,
-        "price_eur_kwh": 0.25157,
+        "timestamp": "2026-12-03T20:45:00.000Z",
+        "price_eur_mwh": 323.38,
+        "price_eur_kwh": 0.32338,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 21,
@@ -1077,9 +1077,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T21:00:00.000Z",
-        "price_eur_mwh": 271.2,
-        "price_eur_kwh": 0.2712,
+        "timestamp": "2026-12-03T21:00:00.000Z",
+        "price_eur_mwh": 364.55,
+        "price_eur_kwh": 0.36455,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 22,
@@ -1089,9 +1089,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T21:15:00.000Z",
-        "price_eur_mwh": 266.27,
-        "price_eur_kwh": 0.26627,
+        "timestamp": "2026-12-03T21:15:00.000Z",
+        "price_eur_mwh": 335.4,
+        "price_eur_kwh": 0.3354,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 22,
@@ -1101,9 +1101,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T21:30:00.000Z",
-        "price_eur_mwh": 258.18,
-        "price_eur_kwh": 0.25818,
+        "timestamp": "2026-12-03T21:30:00.000Z",
+        "price_eur_mwh": 322.97,
+        "price_eur_kwh": 0.32297,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 22,
@@ -1113,9 +1113,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T21:45:00.000Z",
-        "price_eur_mwh": 248.52,
-        "price_eur_kwh": 0.24852,
+        "timestamp": "2026-12-03T21:45:00.000Z",
+        "price_eur_mwh": 296.87,
+        "price_eur_kwh": 0.29687,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 22,
@@ -1125,9 +1125,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T22:00:00.000Z",
-        "price_eur_mwh": 240.9,
-        "price_eur_kwh": 0.2409,
+        "timestamp": "2026-12-03T22:00:00.000Z",
+        "price_eur_mwh": 313.76,
+        "price_eur_kwh": 0.31376,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 23,
@@ -1137,9 +1137,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T22:15:00.000Z",
-        "price_eur_mwh": 235.42,
-        "price_eur_kwh": 0.23542,
+        "timestamp": "2026-12-03T22:15:00.000Z",
+        "price_eur_mwh": 289.93,
+        "price_eur_kwh": 0.28993,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 23,
@@ -1149,9 +1149,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T22:30:00.000Z",
-        "price_eur_mwh": 233.92,
-        "price_eur_kwh": 0.23392,
+        "timestamp": "2026-12-03T22:30:00.000Z",
+        "price_eur_mwh": 284.92,
+        "price_eur_kwh": 0.28492,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 23,
@@ -1161,9 +1161,9 @@
         "price_category": "peak"
       },
       {
-        "timestamp": "2026-12-02T22:45:00.000Z",
-        "price_eur_mwh": 229.54,
-        "price_eur_kwh": 0.22954,
+        "timestamp": "2026-12-03T22:45:00.000Z",
+        "price_eur_mwh": 271.4,
+        "price_eur_kwh": 0.2714,
         "source": "Energy-Charts",
         "day": "today",
         "hour": 23,
@@ -1175,14 +1175,14 @@
     ],
     "stats": {
       "today": {
-        "min": 176.24,
-        "max": 320.94,
-        "avg": 235.22,
+        "min": 211.87,
+        "max": 851.33,
+        "avg": 463.56,
         "negative_hours": 0
       },
       "tomorrow": null
     },
-    "fetched_at": "2026-12-02T01:47:38.081Z"
+    "fetched_at": "2026-12-02T23:43:29.320Z"
   },
   "tomorrow": null
 }
