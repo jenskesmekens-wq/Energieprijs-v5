@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T01:21:51.619025+00:00",
+  "updated_at": "2026-12-23T07:34:01.889727+00:00",
   "current": {
     "success": true,
     "current": {
-      "timestamp": "2026-12-23T01:00:00.000Z",
-      "price_eur_mwh": 169.41,
-      "price_eur_kwh": 0.16941,
+      "timestamp": "2026-12-23T07:00:00.000Z",
+      "price_eur_mwh": 180.02,
+      "price_eur_kwh": 0.18002,
       "source": "Energy-Charts",
       "day": "today",
-      "hour": 2,
-      "hour_label": "02:00",
+      "hour": 8,
+      "hour_label": "08:00",
       "is_current": true,
       "is_negative": false,
       "price_category": "peak"
     },
-    "timestamp": "2026-12-23T01:21:51.301Z"
+    "timestamp": "2026-12-23T07:34:01.430Z"
   },
   "today": {
     "success": true,
@@ -124,7 +124,7 @@
         "day": "today",
         "hour": 2,
         "hour_label": "02:00",
-        "is_current": true,
+        "is_current": false,
         "is_negative": false,
         "price_category": "peak"
       },
@@ -136,7 +136,7 @@
         "day": "today",
         "hour": 2,
         "hour_label": "02:00",
-        "is_current": true,
+        "is_current": false,
         "is_negative": false,
         "price_category": "peak"
       },
@@ -148,7 +148,7 @@
         "day": "today",
         "hour": 2,
         "hour_label": "02:00",
-        "is_current": true,
+        "is_current": false,
         "is_negative": false,
         "price_category": "peak"
       },
@@ -160,7 +160,7 @@
         "day": "today",
         "hour": 2,
         "hour_label": "02:00",
-        "is_current": true,
+        "is_current": false,
         "is_negative": false,
         "price_category": "peak"
       },
@@ -412,7 +412,7 @@
         "day": "today",
         "hour": 8,
         "hour_label": "08:00",
-        "is_current": false,
+        "is_current": true,
         "is_negative": false,
         "price_category": "peak"
       },
@@ -424,7 +424,7 @@
         "day": "today",
         "hour": 8,
         "hour_label": "08:00",
-        "is_current": false,
+        "is_current": true,
         "is_negative": false,
         "price_category": "peak"
       },
@@ -436,7 +436,7 @@
         "day": "today",
         "hour": 8,
         "hour_label": "08:00",
-        "is_current": false,
+        "is_current": true,
         "is_negative": false,
         "price_category": "peak"
       },
@@ -448,7 +448,7 @@
         "day": "today",
         "hour": 8,
         "hour_label": "08:00",
-        "is_current": false,
+        "is_current": true,
         "is_negative": false,
         "price_category": "peak"
       },
@@ -1182,7 +1182,7 @@
       },
       "tomorrow": null
     },
-    "fetched_at": "2026-12-23T01:21:51.548Z"
+    "fetched_at": "2026-12-23T07:34:01.784Z"
   },
   "tomorrow": null
 }
