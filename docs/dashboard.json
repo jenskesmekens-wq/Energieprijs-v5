@@ -1,7 +1,7 @@
 {
   "today_date": "01/01/2027",
   "tomorrow_date": "02/01/2027",
-  "current_price": 0.15386,
+  "current_price": 0.14,
   "cheapest_quarter_today": {
     "time": "09:15",
     "spot_price": 0.02309,
